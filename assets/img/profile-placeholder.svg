@@ -1,0 +1,12 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="700" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F6F5F"/>
+      <stop offset="1" stop-color="#174F44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="400" fill="url(#bg)"/>
+  <circle cx="400" cy="320" r="140" fill="#E8F5F1"/>
+  <path d="M170 670C210 550 300 490 400 490C500 490 590 550 630 670H170Z" fill="#E8F5F1"/>
+  <text x="50%" y="760" fill="#E8F5F1" font-size="36" font-family="Arial, sans-serif" text-anchor="middle">Upload Your Photo</text>
+</svg>

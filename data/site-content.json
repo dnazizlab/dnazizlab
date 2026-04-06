@@ -1,0 +1,133 @@
+{
+  "profile": {
+    "name": "Muhammad Aziz Muslim",
+    "fullTitle": "Muhammad Aziz Muslim, BSc, MSc",
+    "tagline": "Plant and Animal Breeding researcher integrating molecular, quantitative, and applied genetics approaches.",
+    "photo": "assets/img/profile-placeholder.svg",
+    "backgroundImage": "assets/img/hero-bg.svg"
+  },
+  "homeQuickFacts": [
+    "Molecular Plant Breeding",
+    "Integrated Breeding Systems",
+    "Animal Breeding and Genetics"
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "field": "Agrotechnology (Molecular Plant Breeding)",
+      "institution": "Jenderal Soedirman University"
+    },
+    {
+      "degree": "Master",
+      "field": "Integrated Plant and Animal Breeding",
+      "institution": "University of Goettingen"
+    },
+    {
+      "degree": "Master",
+      "field": "Animal Breeding and Genetics",
+      "institution": "BOKU University"
+    }
+  ],
+  "researchInterests": [
+    "Genomic Selection and Marker-Assisted Breeding",
+    "Quantitative Genetics and Trait Prediction",
+    "Sustainable Crop and Livestock Improvement",
+    "Cross-disciplinary Breeding Strategies"
+  ],
+  "researchProjects": [
+    {
+      "title": "Integrative Breeding Pipeline Design",
+      "period": "2024 - Present",
+      "description": "Developing practical frameworks to combine molecular and quantitative data for breeding decisions."
+    },
+    {
+      "title": "Trait Evaluation and Selection Studies",
+      "period": "2023 - 2025",
+      "description": "Evaluating economically important traits and translating analyses into field-ready selection strategies."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Add your publication title here",
+      "details": "Author(s), Year, Journal/Conference, DOI or link."
+    },
+    {
+      "title": "Add your second publication here",
+      "details": "Author(s), Year, Journal/Conference, DOI or link."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Breeding & Genetics",
+      "items": [
+        "Molecular Plant Breeding",
+        "Animal Breeding and Genetics",
+        "Selection Program Design"
+      ]
+    },
+    {
+      "category": "Data & Analysis",
+      "items": [
+        "Quantitative Data Analysis",
+        "Experimental Design",
+        "Statistical Interpretation"
+      ]
+    },
+    {
+      "category": "Professional",
+      "items": [
+        "Scientific Writing",
+        "Research Communication",
+        "Cross-institution Collaboration"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "your-email@example.com",
+    "phone": "+00 000 0000 0000",
+    "location": "Vienna, Austria",
+    "social": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/"
+      }
+    ]
+  },
+  "media": {
+    "embeddedLinks": [
+      {
+        "label": "Personal website / portfolio link",
+        "url": "https://example.com"
+      }
+    ],
+    "youtubeEmbeds": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "documents": [
+      {
+        "label": "Curriculum Vitae (PDF)",
+        "path": "assets/docs/CV-placeholder.txt"
+      }
+    ]
+  },
+  "footer": {
+    "about": "Muhammad Aziz Muslim is focused on advancing resilient breeding systems by integrating molecular insights with quantitative genetics for practical impact in agriculture.",
+    "researchTags": [
+      "Plant Breeding",
+      "Animal Genetics",
+      "Molecular Markers",
+      "Quantitative Genetics",
+      "Genomic Selection",
+      "Sustainable Agriculture"
+    ],
+    "copyright": "© 2026 Muhammad Aziz Muslim. All rights reserved."
+  }
+}

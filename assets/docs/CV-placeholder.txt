@@ -1,0 +1,5 @@
+Replace this file with your real CV PDF.
+Recommended file name: CV-Muhammad-Aziz-Muslim.pdf
+
+After uploading your file, update:
+data/site-content.json -> media.documents[0].path

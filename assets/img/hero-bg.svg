@@ -1,0 +1,20 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="140" y1="100" x2="1800" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123C39"/>
+      <stop offset="1" stop-color="#1F6F5F"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1590 180) rotate(160) scale(820 520)">
+      <stop stop-color="#D8A857" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#D8A857" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 880) rotate(-25) scale(920 620)">
+      <stop stop-color="#A6D9CC" stop-opacity="0.33"/>
+      <stop offset="1" stop-color="#A6D9CC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#g1)"/>
+  <ellipse cx="1600" cy="170" rx="560" ry="300" fill="url(#g2)"/>
+  <ellipse cx="460" cy="890" rx="660" ry="360" fill="url(#g3)"/>
+  <path d="M0 860C300 760 620 740 910 830C1210 920 1530 940 1920 860V1080H0V860Z" fill="#0E2F2C" fill-opacity="0.46"/>
+</svg>
